@@ -1,0 +1,8 @@
+losses:    
+  patch_cosine:
+    type: global_and_patch_cosine
+    weight: 1.0
+    report_only: false
+    params:
+      mode: patch
+    layers: [final]

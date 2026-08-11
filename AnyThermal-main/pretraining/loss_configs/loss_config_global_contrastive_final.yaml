@@ -1,0 +1,8 @@
+losses:  
+  global_contrastive:
+    type: global_contrastive
+    weight: 1.0
+    report_only: false
+    params:
+      temperature: 0.07
+    layers: [final]

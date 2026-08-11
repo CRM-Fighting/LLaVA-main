@@ -1,0 +1,10 @@
+losses:    
+  patch_contrastive:
+    type: patch_contrastive
+    weight: 1.0
+    report_only: false
+    params:
+      temperature: 0.07
+    layers: [final]
+
+  
